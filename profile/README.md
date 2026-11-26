@@ -44,8 +44,9 @@ Every engagement starts with code-level evidence and transfers full ownership ba
 
 ---
 
-## Open-Source Companion Repositories
+## Open-Source Guides & Companion Repositories
 
+- **[`grupavii/fintech-architecture-review-guide`](https://github.com/grupavii/fintech-architecture-review-guide)**: Pre-audit signals, 5-minute intake sheet, and redacted 1-page sample readout for Fintech Architecture Reviews, Technical Due Diligence (PCI-DSS / EU DORA / AI-code risk), AWS/GCP Cost-Hunts, and Payment Migrations.
 - **[`grupavii/deep-tracks-mapping-memory`](https://github.com/grupavii/deep-tracks-mapping-memory)** *(Java)*: Region-based off-heap memory mapping companion code for [Deep Tracks: Mapping India Outside the Heap](https://grupavii.eu/blog/deep-tracks-mapping-india-outside-the-heap/).
 - **[`grupavii/trail-that-went-cold`](https://github.com/grupavii/trail-that-went-cold)** *(Kotlin)*: Reproducer and programmatic fix for [The Trail That Went Cold: Debugging Silent Spring Boot RSocket Fragmentation Failures](https://grupavii.eu/blog/the-trail-that-went-cold/).
 
